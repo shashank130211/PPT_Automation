@@ -1,0 +1,124 @@
+2026-02-08 10:43:06,738 - INFO - Loading Excel file
+2026-02-08 10:43:06,739 - ERROR - Failed to generate PPT
+Traceback (most recent call last):
+  File "C:\Users\LP-308\Desktop\ppt automation 2\Ppt.py", line 136, in generate_ppt
+    excel = load_excel(EXCEL_PATH)
+  File "C:\Users\LP-308\Desktop\ppt automation 2\Ppt.py", line 69, in load_excel
+    return pd.ExcelFile(path)
+           ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\LP-308\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\excel\_base.py", line 1604, in __init__
+    ext = inspect_excel_format(
+        content_or_path=path_or_buffer, storage_options=storage_options
+    )
+  File "C:\Users\LP-308\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\excel\_base.py", line 1452, in inspect_excel_format
+    with get_handle(
+         ~~~~~~~~~~^
+        content_or_path, "rb", storage_options=storage_options, is_text=False
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as handle:
+    ^
+  File "C:\Users\LP-308\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\common.py", line 935, in get_handle
+    handle = open(handle, ioargs.mode)
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\LP-308\\Desktop\\ppt automation 2\\data.xlsx'
+2026-02-08 10:43:54,323 - INFO - Loading Excel file
+2026-02-08 10:43:54,324 - ERROR - Failed to generate PPT
+Traceback (most recent call last):
+  File "C:\Users\LP-308\Desktop\ppt automation 2\Ppt.py", line 136, in generate_ppt
+    excel = load_excel(EXCEL_PATH)
+  File "C:\Users\LP-308\Desktop\ppt automation 2\Ppt.py", line 69, in load_excel
+    return pd.ExcelFile(path)
+           ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\LP-308\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\excel\_base.py", line 1604, in __init__
+    ext = inspect_excel_format(
+        content_or_path=path_or_buffer, storage_options=storage_options
+    )
+  File "C:\Users\LP-308\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\excel\_base.py", line 1452, in inspect_excel_format
+    with get_handle(
+         ~~~~~~~~~~^
+        content_or_path, "rb", storage_options=storage_options, is_text=False
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as handle:
+    ^
+  File "C:\Users\LP-308\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\common.py", line 935, in get_handle
+    handle = open(handle, ioargs.mode)
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\LP-308\\Desktop\\ppt automation 2\\data.xlsx'
+2026-02-08 10:45:12,988 - INFO - Loading Excel file
+2026-02-08 10:45:12,990 - ERROR - Failed to generate PPT
+Traceback (most recent call last):
+  File "C:\Users\LP-308\Desktop\ppt automation 2\Ppt.py", line 136, in generate_ppt
+    excel = load_excel(EXCEL_PATH)
+  File "C:\Users\LP-308\Desktop\ppt automation 2\Ppt.py", line 69, in load_excel
+    return pd.ExcelFile(path)
+           ~~~~~~~~~~~~^^^^^^
+  File "C:\Users\LP-308\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\excel\_base.py", line 1608, in __init__
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Excel file format cannot be determined, you must specify an engine manually.
+2026-02-08 10:47:53,050 - INFO - Loading Excel file
+2026-02-08 10:47:54,286 - ERROR - Failed to generate PPT
+Traceback (most recent call last):
+  File "C:\Users\LP-308\Desktop\ppt automation 2\Ppt.py", line 137, in generate_ppt
+    excel = load_excel(EXCEL_PATH)
+  File "C:\Users\LP-308\Desktop\ppt automation 2\Ppt.py", line 69, in load_excel
+    return pd.ExcelFile(path, engine="openpyxl")
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LP-308\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\excel\_base.py", line 1621, in __init__
+    self._reader = self._engines[engine](
+                   ~~~~~~~~~~~~~~~~~~~~~^
+        self._io,
+        ^^^^^^^^^
+        storage_options=storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        engine_kwargs=engine_kwargs,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\LP-308\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\excel\_openpyxl.py", line 560, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        filepath_or_buffer,
+        ^^^^^^^^^^^^^^^^^^^
+        storage_options=storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        engine_kwargs=engine_kwargs,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\LP-308\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\excel\_base.py", line 554, in __init__
+    self.book = self.load_workbook(self.handles.handle, engine_kwargs)
+                ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\LP-308\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\pandas\io\excel\_openpyxl.py", line 579, in load_workbook
+    return load_workbook(
+        filepath_or_buffer,
+        **(default_kwargs | engine_kwargs),
+    )
+  File "C:\Users\LP-308\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\openpyxl\reader\excel.py", line 346, in load_workbook
+    reader = ExcelReader(filename, read_only, keep_vba,
+                         data_only, keep_links, rich_text)
+  File "C:\Users\LP-308\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\openpyxl\reader\excel.py", line 123, in __init__
+    self.archive = _validate_archive(fn)
+                   ~~~~~~~~~~~~~~~~~^^^^
+  File "C:\Users\LP-308\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\openpyxl\reader\excel.py", line 95, in _validate_archive
+    archive = ZipFile(filename, 'r')
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\Lib\zipfile\__init__.py", line 1401, in __init__
+    self._RealGetContents()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3312.0_x64__qbz5n2kfra8p0\Lib\zipfile\__init__.py", line 1468, in _RealGetContents
+    raise BadZipFile("File is not a zip file")
+zipfile.BadZipFile: File is not a zip file
+2026-02-08 10:55:13,460 - INFO - Starting PPT generation at 2026-02-08 10:55:13.460487
+2026-02-08 10:55:13,462 - INFO - Loading Excel: C:\Users\LP-308\Desktop\ppt automation 2\data.xlsx
+2026-02-08 10:55:13,829 - ERROR - Failed to load Excel: File is not a zip file
+2026-02-08 10:55:13,829 - ERROR - Failed to generate PPT: File is not a zip file
+2026-02-08 10:56:48,606 - INFO - Starting PPT generation at 2026-02-08 10:56:48.606334
+2026-02-08 10:56:48,606 - INFO - Loading Excel: C:\Users\LP-308\Desktop\ppt automation 2\data.xlsx
+2026-02-08 10:56:48,943 - INFO - Loading PPT template: C:\Users\LP-308\Desktop\ppt automation 2\template.pptx
+2026-02-08 10:56:48,973 - ERROR - Error updating text Title 1: Shape 'Title 1' not found in slide
+2026-02-08 10:56:48,974 - ERROR - Error updating text Subtitle 2: Shape 'Subtitle 2' not found in slide
+2026-02-08 10:56:48,974 - ERROR - Error updating table Brand Table: Shape 'Brand Table' not found in slide
+2026-02-08 10:56:49,031 - INFO - PPT saved to: C:\Users\LP-308\Desktop\ppt automation 2\output_updated.pptx
+2026-02-08 10:57:03,492 - INFO - Starting PPT generation at 2026-02-08 10:57:03.492952
+2026-02-08 10:57:03,493 - INFO - Loading Excel: C:\Users\LP-308\Desktop\ppt automation 2\data.xlsx
+2026-02-08 10:57:03,853 - INFO - Loading PPT template: C:\Users\LP-308\Desktop\ppt automation 2\template.pptx
+2026-02-08 10:57:03,939 - INFO - PPT saved to: C:\Users\LP-308\Desktop\ppt automation 2\output_updated.pptx
